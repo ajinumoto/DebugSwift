@@ -838,9 +838,8 @@ debugSwift.setup(enableBetaFeatures: [.agentDebugLog])
 debugSwift.setup(enableBetaFeatures: [.networkBreakpoints])
 ```
 
-Once enabled in `setup`, the breakpoint toggle shortcut appears in the Network traffic list and the **Breakpoints** section appears in **Network → Injection Settings**. Global interception stays off by default until toggled on.
+Once enabled in `setup`, the breakpoint toggle shortcut appears in the Network traffic list and the **Breakpoints** section appears in **Network → Injection Settings**. 
 
-- **Rule matching**: Wildcard URL patterns (`*`, `?`), optional HTTP method filter, and independent **Request** / **Response** phase switches, persisted across launches.
 - **Live editing**: Pause matching traffic in a FIFO queue to edit HTTP status codes, headers, and UTF-8/JSON bodies (binary payloads are preserved read-only), then **Execute**, **Cancel**, **Abort**, or **Reset**.
 - **Floating Mini Bar**: Minimize an active breakpoint sheet into a floating bar with a live 60-second auto-resume countdown and quick actions.
 - **Injection precedence**: When an enabled breakpoint rule matches a request (request-only, response-only, or both), it takes precedence over overlapping Delay Injection, Failure Injection, and Response Modifier/Rewrite rules for that request.
